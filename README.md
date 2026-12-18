@@ -1,0 +1,1 @@
+# Active-directory-group-delegation-rsat
